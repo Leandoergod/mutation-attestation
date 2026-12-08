@@ -1,7 +1,7 @@
 {
   "name": "mutation-attestation",
   "displayName": "Mutation Attestation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A small mutation checker that proves a test battery can catch a defect, with five distinct outcomes per mutant.",
   "author": {
     "name": "Oleg Mashkarin",
@@ -10,5 +10,6 @@
   "homepage": "https://github.com/Leandoergod/mutation-attestation",
   "repository": "https://github.com/Leandoergod/mutation-attestation",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["cli", "mutation-testing", "python", "test-quality", "testing"]
 }
