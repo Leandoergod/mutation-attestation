@@ -33,6 +33,32 @@ python mutate_check.py mutate_check.py test_mutate_check.py mutate_check.mutatio
 `python mutate_check.py --help` prints the full reference: flags (`--timeout`, `--save`, `--out`,
 `--anchors-only`, `--only`), exit codes and the limits listed at the end of this page.
 
+## Install as a Claude Code plugin
+
+The repository is also a Claude Code plugin with its own marketplace. In a Claude Code session:
+
+```
+/plugin marketplace add Leandoergod/mutation-attestation
+/plugin install mutation-attestation@mutation-attestation
+```
+
+In a session, `/plugin install` opens the plugin's details in the `/plugin` panel, where the install
+itself happens. From a shell:
+
+```
+claude plugin marketplace add Leandoergod/mutation-attestation
+claude plugin install mutation-attestation@mutation-attestation
+```
+
+What gets installed is one skill, `mutation-attestation` (`skills/mutation-attestation/SKILL.md`):
+it tells Claude how to run `mutate_check.py` from the plugin folder. The skill runs nothing by
+itself; `mutate_check.py` works on a temporary copy of the script folder.
+
+Requirement: `python3` on PATH. On Windows that is the `python3` command of the Python install
+manager.
+
+The manual path stays: run `mutate_check.py` from the command line, as in Quick start.
+
 ## Example output
 
 The run above, on `examples/`:

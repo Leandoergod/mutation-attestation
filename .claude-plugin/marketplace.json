@@ -1,0 +1,8 @@
+{
+  "name": "mutation-attestation",
+  "description": "A small mutation checker that proves a test battery can catch a defect, with five distinct outcomes per mutant.",
+  "owner": { "name": "Oleg Mashkarin" },
+  "plugins": [
+    { "name": "mutation-attestation", "source": "./" }
+  ]
+}
